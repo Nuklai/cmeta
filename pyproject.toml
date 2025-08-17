@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "cmeta"
+name = "nuklai-cmeta"
 version = "0.1.0"
 description = "CMeta v1: compact metadata format with JSON transforms"
 authors = [{ name = "Matthijs de Vries", email = "matthijs@nukl.ai" }]
@@ -29,3 +29,6 @@ line-length = 100
 python_version = "3.10"
 warn_unused_ignores = true
 strict = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["cmeta"]
