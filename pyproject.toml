@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "nuklai-cmeta"
-version = "0.1.0"
-description = "CMeta v1: compact metadata format with JSON transforms"
+version = "0.2.0"
+description = "CMeta v1.1: compact metadata format with joins and JSON transforms"
 authors = [{ name = "Matthijs de Vries", email = "matthijs@nukl.ai" }]
 readme = "README.md"
 license = { text = "MIT" }
